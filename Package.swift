@@ -31,7 +31,7 @@ enum Constants {
     static var adapterName: String { "VoodooMaxAdapter" }
     static var sdkPackageURL: String { "https://github.com/VoodooADN/ios-sdk-swiftpackage.git" }
     static var sdkPackageName: String { "ios-sdk-swiftpackage" }
-    static var sdkVersion: Version { "4.31.0" }
+    static var sdkVersion: Version { "4.31.1" }
     static var appLovinPackageURL: String { "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git" }
     static var appLovinMinimumVersion: Version { "13.0.0" }
 }
